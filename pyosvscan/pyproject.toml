@@ -56,7 +56,7 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/schnidi/python_packages"
+Homepage = "https://github.com/schnidi/python_packages/tree/main/pyosvscan"
 Documentation = "https://github.com/schnidi/python_packages/tree/main/pyosvscan#readme"
 Repository = "https://github.com/schnidi/python_packages"
 Issues = "https://github.com/schnidi/python_packages/issues"
