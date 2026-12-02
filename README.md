@@ -9,10 +9,9 @@ This repository serves as the home directory for a collection of custom Python p
 | Package | Dependencies | Platforms | Description |
 | :--- | :--- | :--- | :--- |
 | [**pydiskinfo**](pydiskinfo/README.md) | Zero-dependency | Windows, Linux, macOS | Retrieve information about mounted disks, partitions, filesystems, and directory sizes. |
+| [**pyosvscan**](pyosvscan/README.md) | Zero-dependency | Windows, Linux, macOS | Audit Python packages, virtual environments, and requirements files against OSV.dev vulnerability database (Online REST API & Offline CLI). |
 
 *(More packages will be added gradually)*
-
----
 
 ## 🚀 Installation and Usage Methods
 
