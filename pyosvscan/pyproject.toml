@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyosvscan"
+version = "0.1.0"
+description = "A lightweight, zero-dependency, cross-platform Python library for auditing Python packages against OSV.dev (Online API & Offline osv-scanner)."
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "schnidi", email = "your-email@example.com" },
+]
+maintainers = [
+    { name = "schnidi", email = "your-email@example.com" },
+]
+keywords = [
+    "osv",
+    "osv-dev",
+    "osv-scanner",
+    "security",
+    "vulnerability",
+    "audit",
+    "cve",
+    "pypi",
+    "sbom",
+    "zero-dependency",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "Operating System :: OS Independent",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.entry-points."venvhub.security_plugins"]
+osv = "pyosvscan"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/schnidi/python_packages"
+Documentation = "https://github.com/schnidi/python_packages/tree/main/pyosvscan#readme"
+Repository = "https://github.com/schnidi/python_packages"
+Issues = "https://github.com/schnidi/python_packages/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pyosvscan*"]
+exclude = ["tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
