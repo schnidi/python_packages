@@ -35,7 +35,9 @@ git clone https://github.com/schnidi/python_packages.git
 cd python_packages/pyosvscan
 pip install -e .
 ```
-
+```
+python -m pip install "git+https://github.com/schnidi/python_packages.git#subdirectory=pyosvscan"
+```
 ---
 
 ## Quick Start
